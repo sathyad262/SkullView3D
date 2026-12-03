@@ -1,0 +1,32 @@
+# Build outputs
+build/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.obj
+*.exe
+*.lib
+*.dll
+imgui.ini
+
+# Do not commit private or large clinical medical datasets
+data/private/
+data/real_ct/
+data/sample_cq500_dicom/
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.raw
+*.mha
+*.mhd
+
+# Backend & Frontend generated artifacts
+backend/.venv/
+backend/__pycache__/
+backend/workspace_cache/
+frontend/node_modules/
+frontend/dist/

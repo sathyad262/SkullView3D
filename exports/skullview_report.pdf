@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3041 >>
+stream
+BT /F2 16 Tf 42 752 Td (SkullView 3D Professional Edition - Processing Report) Tj ET
+BT /F1 9 Tf 42 731 Td (Generated: 2026-12-01 23:27:58) Tj ET
+BT /F1 9 Tf 42 717 Td (DISCLAIMER: Educational visualization prototype only. NOT clinically validated for diagnosis or treatment.) Tj ET
+BT /F2 12 Tf 42 692 Td (1. Dataset & Calibration Summary) Tj ET
+BT /F1 9 Tf 42 675 Td (Source: Synthetic Skull Phantom \(Demo\) \(built-in://synthetic_skull_phantom\)) Tj ET
+BT /F1 9 Tf 42 661 Td (Dimensions: 96 x 96 x 96 \(884736 voxels, 0.84 MB RAM\)) Tj ET
+BT /F1 9 Tf 42 647 Td (Spacing: 1.000 x 1.000 x 1.000 mm \(Assumed Isotropic\) | Calibrated HU: NO \(8-bit display grayscale\)) Tj ET
+BT /F1 9 Tf 42 633 Td (Quality Check: OK \(96x96x96\) | Range [11, 236] | Mean 42.8 | Std 62.4 | Blank slices: 0) Tj ET
+BT /F2 12 Tf 42 608 Td (2. Hardware & Segmentation Results) Tj ET
+BT /F1 9 Tf 42 591 Td (GPU: NVIDIA GeForce RTX 2050 | Compute 8.6 | VRAM: 791 / 4096 MB | Active Backend: CUDA GPU \(NVIDIA GeForce RTX 2050\)) Tj ET
+BT /F1 9 Tf 42 577 Td (Bone Threshold: 135 | Segmented Voxels: 83114 \(9.39%\) | Mean: 42.82 | StdDev: 62.39) Tj ET
+BT /F2 12 Tf 42 552 Td (3. 3D Surface Reconstruction) Tj ET
+BT /F1 9 Tf 42 535 Td (Method: GPU Marching Cubes \(CUDA + Thrust Prefix-Sum\) | Triangles: 91925 | Unique Vertices: 46498 | Build Time: 47.60 ms) Tj ET
+BT /F2 12 Tf 42 510 Td (5. Measured Performance Benchmarks \(CPU vs OpenMP vs CUDA\)) Tj ET
+BT /F1 9 Tf 42 493 Td (Operation                 | Volume    | CPU\(ms\) | OMP-D\(ms\) | CUDA-T\(ms\) | CUDA-K\(ms\) | KernSpd | Match) Tj ET
+BT /F1 9 Tf 42 479 Td (--------------------------------------------------------------------------------------------------------) Tj ET
+BT /F1 9 Tf 42 465 Td (Thresholding              | 96x96x96  |   1.109 |     0.330 |      1.898 |      0.277 |   4.00x | PASS) Tj ET
+BT /F1 9 Tf 42 451 Td (GaussianFilter3x3         | 96x96x96  |   5.331 |     2.171 |      1.641 |      0.319 |  16.71x | PASS) Tj ET
+BT /F1 9 Tf 42 437 Td (MedianFilter3x3           | 96x96x96  |  86.846 |    13.653 |      2.508 |      0.990 |  87.71x | PASS) Tj ET
+BT /F1 9 Tf 42 423 Td (Normalization             | 96x96x96  |   2.702 |     0.709 |      1.707 |      0.134 |  20.23x | PASS) Tj ET
+BT /F1 9 Tf 42 409 Td (VoxelClassification       | 96x96x96  |   1.854 |     0.672 |      2.332 |      0.347 |   5.34x | PASS) Tj ET
+BT /F1 9 Tf 42 395 Td (Histogram256              | 96x96x96  |   0.627 |     0.834 |      1.607 |      0.252 |   2.49x | PASS) Tj ET
+BT /F1 9 Tf 42 381 Td (IsolatedNoiseRemoval      | 96x96x96  |   2.071 |     0.812 |      1.746 |      0.278 |   7.44x | PASS) Tj ET
+BT /F1 9 Tf 42 367 Td (ConnectedComponents3D     | 96x96x96  |   7.209 |     8.459 |      3.012 |      0.275 |  26.17x | PASS) Tj ET
+BT /F1 9 Tf 42 353 Td (VolumeStats               | 96x96x96  |   2.601 |     1.681 |      1.749 |      0.069 |  37.92x | PASS) Tj ET
+BT /F1 9 Tf 42 339 Td (SurfaceReconstruction3D   | 96x96x96  | 133.213 |   133.213 |     27.450 |      2.897 |  45.98x | PASS) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000116 00000 n 
+0000000184 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3485
+%%EOF
